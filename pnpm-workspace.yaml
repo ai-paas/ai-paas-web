@@ -6,4 +6,4 @@ allowBuilds:
   msw: true
 
 overrides:
-  dompurify: '>=3.4.14'
+  dompurify: '>=3.4.17'
